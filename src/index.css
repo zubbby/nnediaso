@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans bg-slate-50 text-slate-900 antialiased;
+  }
+}
+
+@layer components {
+  .page-hero {
+    @apply relative overflow-hidden text-white shadow-premium;
+  }
+
+  .page-hero-overlay {
+    @apply pointer-events-none absolute inset-0;
+    background-image: linear-gradient(
+      to right,
+      rgb(11 18 53 / 0.88),
+      rgb(23 37 84 / 0.72),
+      rgb(23 37 84 / 0.45)
+    );
+  }
+
+  .page-hero-overlay-image {
+    @apply pointer-events-none absolute inset-0;
+    background-color: rgb(11 18 53 / 0.35);
+  }
+
+  .hero-badge {
+    @apply inline-flex items-center gap-2 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-slate-100 backdrop-blur;
+  }
+
+  .cta-primary {
+    @apply inline-flex h-12 items-center justify-center rounded-xl bg-emeraldSoft-600 px-6 text-sm font-semibold text-white shadow-lg transition duration-300 hover:-translate-y-0.5 hover:bg-emeraldSoft-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emeraldSoft-500 focus-visible:ring-offset-2;
+  }
+
+  .cta-secondary {
+    @apply inline-flex h-12 items-center justify-center rounded-xl border border-white/30 bg-white/10 px-6 text-sm font-semibold text-white backdrop-blur transition duration-300 hover:-translate-y-0.5 hover:bg-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/50 focus-visible:ring-offset-2;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    @apply rounded-2xl border border-white/55 bg-white/80 p-6 shadow-soft backdrop-blur-xl;
+  }
+
+  .section-wrap {
+    @apply space-y-10 md:space-y-12;
+  }
+
+  .gradient-ring {
+    @apply rounded-2xl border border-transparent p-[1px];
+    background-image: linear-gradient(
+      to right,
+      rgb(37 99 235 / 0.3),
+      rgb(16 185 129 / 0.3)
+    );
+  }
+}
